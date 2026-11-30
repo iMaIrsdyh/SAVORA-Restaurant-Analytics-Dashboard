@@ -1,0 +1,1 @@
+Logo dan stylesheet SAVORA disimpan di folder ini.\n

@@ -1,0 +1,17 @@
+menu_id,menu_name,category,selling_price,kitchen_station,food_cost_ratio,unit_food_cost,gross_margin_pct
+M001,Classic Ribeye Steak,Steak,139000,Grill,0.8054,111951,19.5
+M002,Black Pepper Steak,Steak,129000,Grill,0.785,101265,21.5
+M003,Creamy Mushroom Pasta,Pasta,79000,Pasta,0.6729,53159,32.7
+M004,Beef Bolognese Pasta,Pasta,85000,Pasta,0.6933,58930,30.7
+M005,Margherita Pizza,Pizza,89000,Pizza,0.6627,58980,33.7
+M006,Pepperoni Pizza,Pizza,99000,Pizza,0.7545,74696,24.6
+M007,Classic Cheeseburger,Burger,69000,Grill,0.6423,44319,35.8
+M008,Double Beef Burger,Burger,85000,Grill,0.7443,63266,25.6
+M009,Chicken Burger,Burger,65000,Grill,0.6321,41086,36.8
+M010,Chicken Alfredo Pasta,Pasta,82000,Pasta,0.6831,56014,31.7
+M011,Truffle Mushroom Pizza,Pizza,109000,Pizza,0.8258,90012,17.4
+M012,Tenderloin Steak,Steak,159000,Grill,0.836,132924,16.4
+M013,French Fries,Side,29000,Fryer,0.5607,16260,43.9
+M014,Chicken Wings,Side,39000,Fryer,0.7035,27436,29.6
+M015,Iced Tea,Beverage,18000,Beverage,0.4894,8809,51.1
+M016,Fresh Lemonade,Beverage,25000,Beverage,0.5811,14527,41.9

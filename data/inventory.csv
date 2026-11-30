@@ -1,0 +1,49 @@
+inventory_id,branch_id,item_name,inventory_category,current_stock,minimum_stock,unit,unit_cost,stock_status
+INV0101,BR001,Beef,Protein,16,12,pack,75740,Sufficient
+INV0102,BR001,Chicken,Beverage,27,16,liter,75750,Sufficient
+INV0103,BR001,Pasta,Protein,30,10,pack,32327,Sufficient
+INV0104,BR001,Pizza Dough,Dry Goods,19,11,pack,57976,Sufficient
+INV0105,BR001,Mozzarella,Protein,7,9,liter,49681,Low Stock
+INV0106,BR001,Tomato Sauce,Dry Goods,20,8,liter,52654,Sufficient
+INV0107,BR001,Lettuce,Dairy,31,11,unit,88096,Sufficient
+INV0108,BR001,Potato,Dairy,37,9,pack,58937,Sufficient
+INV0109,BR001,Mushroom,Dry Goods,26,14,kg,33698,Sufficient
+INV0110,BR001,Cooking Cream,Protein,35,15,kg,66259,Sufficient
+INV0111,BR001,Soft Drink,Dry Goods,32,12,liter,81793,Sufficient
+INV0112,BR001,Lemon,Dairy,11,15,pack,62804,Low Stock
+INV0113,BR001,Bread Bun,Dry Goods,18,13,kg,74663,Sufficient
+INV0114,BR001,Pepperoni,Produce,6,9,pack,77123,Low Stock
+INV0115,BR001,Cooking Oil,Produce,28,12,unit,61448,Sufficient
+INV0116,BR001,Seasoning,Beverage,30,17,liter,50828,Sufficient
+INV0201,BR002,Beef,Dry Goods,25,14,unit,77467,Sufficient
+INV0202,BR002,Chicken,Produce,26,12,pack,54864,Sufficient
+INV0203,BR002,Pasta,Beverage,13,8,kg,17637,Sufficient
+INV0204,BR002,Pizza Dough,Dry Goods,7,8,unit,31626,Low Stock
+INV0205,BR002,Mozzarella,Protein,21,9,liter,58622,Sufficient
+INV0206,BR002,Tomato Sauce,Dairy,44,16,liter,30144,Sufficient
+INV0207,BR002,Lettuce,Dairy,16,9,pack,46927,Sufficient
+INV0208,BR002,Potato,Dairy,7,10,liter,79229,Low Stock
+INV0209,BR002,Mushroom,Beverage,45,16,kg,78953,Sufficient
+INV0210,BR002,Cooking Cream,Produce,9,10,pack,76025,Low Stock
+INV0211,BR002,Soft Drink,Dairy,8,9,liter,16671,Low Stock
+INV0212,BR002,Lemon,Dry Goods,9,13,unit,54182,Low Stock
+INV0213,BR002,Bread Bun,Protein,26,8,kg,87255,Sufficient
+INV0214,BR002,Pepperoni,Beverage,25,11,kg,35546,Sufficient
+INV0215,BR002,Cooking Oil,Dairy,42,13,unit,44108,Sufficient
+INV0216,BR002,Seasoning,Dairy,19,10,unit,46277,Sufficient
+INV0301,BR003,Beef,Produce,20,11,pack,61597,Sufficient
+INV0302,BR003,Chicken,Produce,36,17,kg,51406,Sufficient
+INV0303,BR003,Pasta,Dry Goods,14,9,pack,81862,Sufficient
+INV0304,BR003,Pizza Dough,Produce,23,9,unit,41862,Sufficient
+INV0305,BR003,Mozzarella,Produce,34,8,liter,54980,Sufficient
+INV0306,BR003,Tomato Sauce,Beverage,44,15,pack,80914,Sufficient
+INV0307,BR003,Lettuce,Dry Goods,8,10,pack,81338,Low Stock
+INV0308,BR003,Potato,Beverage,26,11,pack,13876,Sufficient
+INV0309,BR003,Mushroom,Dry Goods,16,13,unit,62312,Sufficient
+INV0310,BR003,Cooking Cream,Produce,45,16,liter,79961,Sufficient
+INV0311,BR003,Soft Drink,Dry Goods,31,10,kg,73678,Sufficient
+INV0312,BR003,Lemon,Protein,24,16,pack,80264,Sufficient
+INV0313,BR003,Bread Bun,Dry Goods,8,10,unit,40965,Low Stock
+INV0314,BR003,Pepperoni,Dry Goods,23,9,unit,40216,Sufficient
+INV0315,BR003,Cooking Oil,Beverage,22,17,kg,26949,Sufficient
+INV0316,BR003,Seasoning,Protein,38,14,liter,45787,Sufficient

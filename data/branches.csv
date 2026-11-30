@@ -1,0 +1,4 @@
+branch_id,branch_name,city,latitude,longitude,branch_type
+BR001,SAVORA Padang,Padang,-0.9471,100.4172,Flagship
+BR002,SAVORA Bukittinggi,Bukittinggi,-0.3056,100.3692,Standard
+BR003,SAVORA Payakumbuh,Payakumbuh,-0.228,100.6321,Standard
